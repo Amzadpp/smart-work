@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* next-themes sets data-theme="dark" on <html> */
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme inline {
+  --color-ink: #11141a;
+  --color-night: #0d0f13;
+  --color-panel: #151920;
+  --color-gold: #e8ae2a;
+  --color-gold-light: #f8d36f;
+  --color-gold-mid: #dc9c14;
+  --color-gold-deep: #b77c07;
+  --font-display: var(--f-display), system-ui, sans-serif;
+  --font-body: var(--f-body), system-ui, sans-serif;
+}
+
+:root { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
