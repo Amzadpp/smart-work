@@ -1,16 +1,27 @@
 @import "tailwindcss";
 
-/* next-themes sets data-theme="dark" on <html> */
+/* next-themes <html data-theme="dark"> lagata hai */
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
 
+/* Colors ki values lib/colors.js me hain; yaha sirf Tailwind ko naam bataye hain */
 @theme inline {
-  --color-ink: #11141a;
-  --color-night: #0d0f13;
-  --color-panel: #151920;
-  --color-gold: #e8ae2a;
-  --color-gold-light: #f8d36f;
-  --color-gold-mid: #dc9c14;
-  --color-gold-deep: #b77c07;
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-fg: var(--c-fg);
+  --color-soft: var(--c-soft);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-line2: var(--c-line2);
+  --color-tint: var(--c-tint);
+  --color-tint-line: var(--c-tint-line);
+  --color-header: var(--c-header);
+  --color-primary: var(--c-primary);
+  --color-primary-light: var(--c-primary-light);
+  --color-primary-deep: var(--c-primary-deep);
+  --color-primary-ink: var(--c-primary-ink);
+  --color-on-primary: var(--c-on-primary);
+  --color-night: var(--c-night);
+  --color-night2: var(--c-night2);
   --font-display: var(--f-display), system-ui, sans-serif;
   --font-body: var(--f-body), system-ui, sans-serif;
 }

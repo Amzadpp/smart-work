@@ -5,7 +5,7 @@ import { wrap, btn, btnOutline, sec, card } from '@/lib/ui';
 
 export const metadata = {
   title: 'Contact & Free Quote',
-  description: 'Contact Smart Work Office Solution in Nagina, Bijnor for a free furniture quote. Visit us at Mohalla Qazi Sarai 1st, Nagina, Uttar Pradesh 246762.',
+  description: 'Contact Smart Work Office Solution in Nagina, Bijnor for a free quote. Visit us at Mohalla Qazi Sarai 1st, Nagina, Uttar Pradesh 246762.',
   alternates: { canonical: '/contact' },
 };
 
@@ -26,12 +26,12 @@ export default async function Contact({ searchParams }) {
           </div>
           <aside className={`${card} ${pad}`}>
             <h2 className="font-display text-xl font-bold">Visit or call</h2>
-            <address className="my-3 not-italic leading-relaxed text-slate-700 dark:text-slate-300">
-              <b className="block font-display text-lg text-ink dark:text-white">{site.name}</b>
+            <address className="my-3 not-italic leading-relaxed text-soft">
+              <b className="block font-display text-lg text-fg">{site.name}</b>
               {a.street}<br />{a.city}, District {a.district}<br />{a.state} {a.pin}
             </address>
-            {site.phone && <p className="mt-2"><a className="font-bold" href={`tel:${site.phone}`}>{site.phone}</a></p>}
-            {site.email && <p className="mt-2"><a className="font-bold" href={`mailto:${site.email}`}>{site.email}</a></p>}
+            {site.phone && <p className="mt-2"><a className="font-bold text-primary-ink" href={`tel:${site.phone}`}>{site.phone}</a></p>}
+            {site.email && <p className="mt-2"><a className="font-bold text-primary-ink" href={`mailto:${site.email}`}>{site.email}</a></p>}
             <div className="mt-6 flex flex-wrap gap-3">
               {wa && <a className={btn} href={wa} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>}
               <a className={btnOutline} href={map} target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
