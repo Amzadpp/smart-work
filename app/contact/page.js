@@ -33,7 +33,26 @@ export default async function Contact({ searchParams }) {
             {site.phone && <p className="mt-2"><a className="font-bold text-primary-ink" href={`tel:${site.phone}`}>{site.phone}</a></p>}
             {site.email && <p className="mt-2"><a className="font-bold text-primary-ink" href={`mailto:${site.email}`}>{site.email}</a></p>}
             <div className="mt-6 flex flex-wrap gap-3">
-              {wa && <a className={btn} href={wa} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>}
+              {wa && (
+                <a
+                  href={wa}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3.5 font-bold text-white shadow-lg shadow-green-500/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#20bd5a]"
+                >
+                  {/* WhatsApp SVG icon */}
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path d="M20.52 3.48A11.78 11.78 0 0 0 12.13 0C5.55 0 .2 5.35.2 11.93c0 2.1.55 4.16 1.6 5.97L.1 24l6.25-1.64a11.9 11.9 0 0 0 5.77 1.47h.01c6.58 0 11.93-5.35 11.93-11.93a11.85 11.85 0 0 0-3.54-8.42ZM12.13 21.8a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.43-9.88 9.88-9.88a9.8 9.8 0 0 1 6.99 2.9 9.8 9.8 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88Z" />
+                  </svg>
+                  Chat on WhatsApp
+                </a>
+              )}
               <a className={btnOutline} href={map} target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
             </div>
           </aside>
