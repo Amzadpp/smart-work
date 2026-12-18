@@ -8,7 +8,7 @@ import { wrap, sec } from '@/lib/ui';
 
 export const metadata = {
   title: 'Gallery',
-  description: 'Browse our work: glass partitions, wooden partitions, wardrobes, modular kitchens, TV units, beds and main gates by Smart Work Office Solution, Nagina, Bijnor.',
+  description: 'Browse modular kitchens, TV units, wardrobes, wooden partitions, aluminium and glass work, iron and steel work and hospital surgical parts by Smart Work Office Solution.',
   alternates: { canonical: '/gallery' },
 };
 
@@ -20,7 +20,12 @@ export default async function Gallery({ searchParams }) {
         image: photos.map((p) => ({ '@type': 'ImageObject', contentUrl: `${site.url}${p.src}`, name: p.title })) }} />
       <PageHero title="Our work" text="Choose a category to see designs. Tap any photo to view it larger." crumbs={[[null, 'Gallery']]} />
       <section className={sec}>
-        <div className={wrap}><GalleryTabs initial={typeof sp?.cat === 'string' ? sp.cat : 'all'} /></div>
+        <div className={wrap}>
+          <GalleryTabs
+            initial={typeof sp?.cat === 'string' ? sp.cat : 'all'}
+            initialSubcat={typeof sp?.subcat === 'string' ? sp.subcat : null}
+          />
+        </div>
       </section>
       <CtaBand title="Liked a design?" text="Send us the photo and your room size. We will quote it made to fit." />
     </>
