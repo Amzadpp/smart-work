@@ -34,7 +34,7 @@ const business = {
   name: site.name, slogan: site.tagline, url: site.url, image: `${site.url}/og.png`, logo: `${site.url}/mark.png`,
   ...(site.phone && { telephone: site.phone }), ...(site.email && { email: site.email }),
   address: { '@type': 'PostalAddress', streetAddress: a.street, addressLocality: a.city, addressRegion: a.state, postalCode: a.pin, addressCountry: a.country },
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Bijnor' }, { '@type': 'State', name: 'Uttar Pradesh' }],
+  areaServed: [{ '@type': 'AdministrativeArea', name: 'East Delhi' }, { '@type': 'State', name: 'Delhi' }],
   makesOffer: products.map((p) => ({ '@type': 'Offer', itemOffered: { '@type': 'Product', name: p.name, description: p.short } })),
 };
 

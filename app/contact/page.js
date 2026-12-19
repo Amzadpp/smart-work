@@ -5,7 +5,7 @@ import { wrap, btn, btnOutline, sec, card } from '@/lib/ui';
 
 export const metadata = {
   title: 'Contact & Free Quote',
-  description: 'Contact Smart Work Office Solution in Nagina, Bijnor for a free quote. Visit us at Mohalla Qazi Sarai 1st, Nagina, Uttar Pradesh 246762.',
+  description: 'Contact Smart Work Office Solution in Dilshad Colony, East Delhi for a free quote. Visit us at J-38 L.S.-4 Block - V, Near SBI ATM, Dilshad Colony, Delhi 110095.',
   alternates: { canonical: '/contact' },
 };
 
