@@ -33,7 +33,7 @@
 //         <div className={`${wrap} grid items-center gap-14 md:grid-cols-[.95fr_1.05fr]`}>
 //           <div>
 //             <h1 className={h1}>Smart furniture and interiors for offices and homes.</h1>
-//             <p className={lead}>Glass partitions, wardrobes, kitchens, TV units, beds and gates, made to fit your space in Nagina, Bijnor and across Uttar Pradesh.</p>
+//             <p className={lead}>Glass partitions, wardrobes, kitchens, TV units, patient beds, sofas, recliners and gates, made to fit your space in Nagina, Bijnor and across Uttar Pradesh.</p>
 //             <div className="mt-8 flex flex-wrap gap-3.5">
 //               <Link className={btn} href="/contact">Get a free quote</Link>
 //               <Link className={btnOutline} href="/gallery">See our work</Link>
@@ -145,7 +145,8 @@ const paths = {
   wardrobes: 'M5 3h14v18H5z M12 3v18 M9.5 11v3 M14.5 11v3',
   'modular-kitchens': 'M4 3h16v6H4z M12 3v6 M4 13h16v8H4z M4 17h16 M12 13v8',
   'tv-units': 'M3 4h18v11H3z M8 20h8 M12 15v5',
-  beds: 'M3 20V6 M3 15h18v5 M21 20v-6a3 3 0 00-3-3h-8v4',
+  'patient-beds': 'M3 20V6 M3 15h18v5 M21 20v-6a3 3 0 00-3-3h-8v4',
+  'sofa-recliners': 'M3 10h18v8H3z M5 10V7h14v3 M3 18v3 M21 18v3 M7 18v3 M17 18v3',
   'main-gates': 'M3 3v18 M21 3v18 M3 6h18 M12 6v15 M7.5 9v9 M16.5 9v9',
   ruler: 'M3.5 16.5l13-13 4 4-13 13z M7 13l2 2 M10 10l2 2 M13 7l2 2',
   resize: 'M4 9V4h5 M20 15v5h-5 M4 4l6 6 M20 20l-6-6',
@@ -252,7 +253,7 @@ export default function Home() {
               <span className="bg-linear-to-r from-primary-deep via-primary to-primary-light bg-clip-text text-transparent">offices and homes.</span>
             </h1>
             <Underline className="mt-3" />
-            <p className={lead}>Glass partitions, wardrobes, kitchens, TV units, beds and gates, made to fit your space in Nagina, Bijnor and across Uttar Pradesh.</p>
+            <p className={lead}>Glass partitions, wardrobes, kitchens, TV units, patient beds, sofas, recliners and gates, made to fit your space in Nagina, Bijnor and across Uttar Pradesh.</p>
 
             <div className="mt-8 flex flex-wrap gap-3.5">
               <Link className={`${btn} inline-flex items-center gap-2`} href="/contact">Get a free quote <Icon n="arrow" className="size-5" /></Link>

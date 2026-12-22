@@ -7,7 +7,7 @@ import { wrap, sec } from '@/lib/ui';
 
 export const metadata = {
   title: 'Furniture & Interior Categories',
-  description: 'Glass partitions, wooden partitions, wardrobes, modular kitchens, TV units, beds and main gates from Smart Work Office Solution, Nagina, Bijnor.',
+  description: 'Glass partitions, wooden partitions, wardrobes, modular kitchens, TV units, patient beds, sofas, recliners and main gates from Smart Work Office Solution, Nagina, Bijnor.',
   alternates: { canonical: '/products' },
 };
 
