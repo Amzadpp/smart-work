@@ -6,7 +6,7 @@ import { wrap, h2, h3, sec, card, tint, tile } from '@/lib/ui';
 
 export const metadata = {
   title: 'About Us',
-  description: 'Smart Work Office Solution is a GST-registered furniture and interiors business in Nagina, Bijnor, making partitions, wardrobes, kitchens, TV units, beds and gates.',
+  description: 'Smart Work Office Solution is a GST-registered furniture and interiors business in Nagina, Bijnor, making partitions, wardrobes, kitchens, TV units, patient beds, sofas, recliners and gates.',
   alternates: { canonical: '/about' },
 };
 

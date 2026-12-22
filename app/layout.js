@@ -12,7 +12,7 @@ const display = { variable: '' };
 const body = { variable: '' };
 
 const title = 'Furniture & Interior Solutions in Nagina, Bijnor';
-const description = 'Smart Work Office Solution makes glass and wooden partitions, wardrobes, modular kitchens, TV units, beds and main gates in Nagina, Bijnor and across Uttar Pradesh. Get a free quote.';
+const description = 'Smart Work Office Solution makes glass and wooden partitions, wardrobes, modular kitchens, TV units, patient beds, sofas, recliners and main gates in Nagina, Bijnor and across Uttar Pradesh. Get a free quote.';
 
 export const metadata = {
   metadataBase: new URL(site.url),

@@ -5,7 +5,7 @@ import { wrap, btn, btnOutline, sec, card } from '@/lib/ui';
 
 export const metadata = {
   title: 'Contact & Free Quote',
-  description: 'Contact Smart Work Office Solution in Dilshad Colony, East Delhi for a free quote. Visit us at J-38 L.S.-4 Block - V, Near SBI ATM, Dilshad Colony, Delhi 110095.',
+  description: 'Contact Smart Work Office Solution in Dilshad Colony, East Delhi for a free quote. Visit SABIR RAZA KHAN at J-38/S-4, Block-J, Near SBI ATM, Dilshad Colony, Jhilmil, Delhi 110095.',
   alternates: { canonical: '/contact' },
 };
 
@@ -13,7 +13,7 @@ export default async function Contact({ searchParams }) {
   const sp = await searchParams;
   const a = site.address;
   const wa = waLink();
-  const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${site.name}, ${a.street}, ${a.city}, ${a.district}, ${a.state} ${a.pin}`)}`;
+  const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${site.name}, ${a.recipient}, ${a.street}, ${a.city}, PO ${a.postOffice}, ${a.district}, ${a.state} ${a.pin}`)}`;
   const pad = 'p-6 md:p-10';
   return (
     <>
@@ -28,7 +28,11 @@ export default async function Contact({ searchParams }) {
             <h2 className="font-display text-xl font-bold">Visit or call</h2>
             <address className="my-3 not-italic leading-relaxed text-soft">
               <b className="block font-display text-lg text-fg">{site.name}</b>
-              {a.street}<br />{a.city}, District {a.district}<br />{a.state} {a.pin}
+              {a.recipient}<br />
+              {a.street}<br />
+              {a.city}, PO: {a.postOffice}<br />
+              District {a.district}<br />
+              {a.state} - {a.pin}
             </address>
             {site.phone && <p className="mt-2"><a className="font-bold text-primary-ink" href={`tel:${site.phone}`}>{site.phone}</a></p>}
             {site.email && <p className="mt-2"><a className="font-bold text-primary-ink" href={`mailto:${site.email}`}>{site.email}</a></p>}
